@@ -8,7 +8,7 @@ import FormBody from "@templates/form-body";
 export default function ModuleTemplateHome() {
   return (
     <FormBody title="Module Template">
-      <p className="text-sm text-slate-600 dark:text-slate-300">
+      <p className="body-text">
         Test text
       </p>
     </FormBody>
